@@ -1,3 +1,12 @@
+## v1.5.1.0 (2026-12-05)
+
+Release v1.5.1.0
+
+- Remove awareness of package slots from code (all packages should be slot 0)
+- Update man page
+- Dependency updates for ghc-9.14
+- Fix small typos in help text
+
 ## v1.5.0.0 (2025-03-06)
 
 Release v1.5.0.0
