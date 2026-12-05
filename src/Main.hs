@@ -438,7 +438,7 @@ progInfo = do pName <- getProgName
                            , "            * GHC upgrade"
                            , "            * Haskell dependency upgrade"
                            , ""
-                           , "Usage: " ++ pName ++ " [Options [-- [PM options]]"
+                           , "Usage: " ++ pName ++ " [Options] [-- [PM options]]"
                            , ""
                            , ""
                            , "Options:"]

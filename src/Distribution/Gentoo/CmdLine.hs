@@ -235,7 +235,7 @@ options =
             )
         "target")
         "Use a custom target. May be given multiple times.\n\
-        \    Enables portage PM and reinstall-targets mode."
+        \    Enables portage PM and reinstall-atoms mode."
     , Option []    ["mode"]
         (ReqArg (fromCmdline (\a c -> c { cmdLineMode = a })) "mode")
         (argHelp (Proxy @RunMode))
@@ -271,7 +271,7 @@ options =
     pmList = unlines . map (" * " ++) $ definedPMs
     defPM = "The last valid value of PM specified is chosen.\n\
             \    The default package manager is: " ++ defaultPMName ++ ",\n\
-            \    which can be overriden with the \"PACKAGE_MANAGER\"\n\
+            \    which can be overridden with the \"PACKAGE_MANAGER\"\n\
             \    environment variable."
 
     updateTarget :: Either CustomTarget BuildTarget -> CmdLineArgs -> CmdLineArgs
